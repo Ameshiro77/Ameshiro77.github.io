@@ -603,13 +603,6 @@
   </url>
   
   <url>
-    <loc>https://www.ameshiro77.cn/tags/%E6%95%B0%E5%AD%A6/</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
     <loc>https://www.ameshiro77.cn/tags/HICO-DET/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
@@ -618,6 +611,13 @@
   
   <url>
     <loc>https://www.ameshiro77.cn/tags/%E4%BA%BA-%E7%89%A9%E4%BA%A4%E4%BA%92%E6%A3%80%E6%B5%8B/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.ameshiro77.cn/tags/%E6%95%B0%E5%AD%A6/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -666,20 +666,6 @@
   </url>
   
   <url>
-    <loc>https://www.ameshiro77.cn/tags/%E8%AE%A1%E7%AE%97%E6%9C%BA%E8%A7%86%E8%A7%89/</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://www.ameshiro77.cn/tags/openCV/</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
     <loc>https://www.ameshiro77.cn/tags/Node-js/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
@@ -708,6 +694,20 @@
   </url>
   
   <url>
+    <loc>https://www.ameshiro77.cn/tags/%E8%AE%A1%E7%AE%97%E6%9C%BA%E8%A7%86%E8%A7%89/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.ameshiro77.cn/tags/openCV/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
     <loc>https://www.ameshiro77.cn/tags/%E6%B8%B8%E6%88%8F/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
@@ -722,13 +722,6 @@
   </url>
   
   <url>
-    <loc>https://www.ameshiro77.cn/tags/%E6%99%BA%E8%83%BD%E4%BD%93/</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
     <loc>https://www.ameshiro77.cn/tags/%E6%94%B6%E7%BC%A9%E6%98%A0%E5%B0%84%E5%AE%9A%E7%90%86/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
@@ -736,28 +729,7 @@
   </url>
   
   <url>
-    <loc>https://www.ameshiro77.cn/tags/%E8%92%99%E7%89%B9%E5%8D%A1%E6%B4%9B/</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://www.ameshiro77.cn/tags/RM%E7%AE%97%E6%B3%95/</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://www.ameshiro77.cn/tags/AC%E7%AE%97%E6%B3%95/</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://www.ameshiro77.cn/tags/DQN/</loc>
+    <loc>https://www.ameshiro77.cn/tags/%E6%99%BA%E8%83%BD%E4%BD%93/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -771,7 +743,35 @@
   </url>
   
   <url>
+    <loc>https://www.ameshiro77.cn/tags/%E8%92%99%E7%89%B9%E5%8D%A1%E6%B4%9B/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.ameshiro77.cn/tags/DQN/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.ameshiro77.cn/tags/RM%E7%AE%97%E6%B3%95/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
     <loc>https://www.ameshiro77.cn/tags/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.ameshiro77.cn/tags/AC%E7%AE%97%E6%B3%95/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -827,14 +827,14 @@
   </url>
   
   <url>
-    <loc>https://www.ameshiro77.cn/tags/GAN/</loc>
+    <loc>https://www.ameshiro77.cn/tags/%E6%89%A9%E6%95%A3%E6%A8%A1%E5%9E%8B/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://www.ameshiro77.cn/tags/%E6%89%A9%E6%95%A3%E6%A8%A1%E5%9E%8B/</loc>
+    <loc>https://www.ameshiro77.cn/tags/GAN/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -864,13 +864,6 @@
   </url>
   
   <url>
-    <loc>https://www.ameshiro77.cn/categories/openCV/</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
     <loc>https://www.ameshiro77.cn/categories/Vue/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
@@ -879,6 +872,13 @@
   
   <url>
     <loc>https://www.ameshiro77.cn/categories/pytorch/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.ameshiro77.cn/categories/openCV/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
